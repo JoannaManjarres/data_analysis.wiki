@@ -9,15 +9,14 @@ Este código apresenta uma análise dos novos dados fornecidos pelo Ailton onde 
 
 Os dados foram separados entre os receptores com conexao LOS e NLOS 
 E como esperado os BEAMS [LOS] apresentam uma maior segregação a partir das coordenadas.
-![relation_coord_with_Tx_1X8_beams_NLOS](https://user-images.githubusercontent.com/65310634/216439494-586fe34d-ad7e-4ff6-9d28-13ecb4cfd2ec.png)
 
-
-
-![relation_coord_with_Tx_1X16_beams_LOS](https://user-images.githubusercontent.com/65310634/216439551-b7a99ae0-9141-4e4f-a80d-b056dddf1c51.png)
+![relation_coord_with_Tx_1X8_beams_LOS](https://user-images.githubusercontent.com/65310634/216441044-6c21bf65-b910-467c-8071-1e53dc4247a1.png)
+![relation_coord_with_Tx_1X16_beams_extend_LOS](https://user-images.githubusercontent.com/65310634/216441067-c2fbe823-6e81-4cbf-be64-c432fa3ef49c.png)
 
 
 Já para o caso NLOS esta segregacao é menor, porém ainda é possivel notar predominancia de algums señores 
-![relation_coord_with_Tx_1X8_beams_NLOS](https://user-images.githubusercontent.com/65310634/216439646-fecb1ac9-4f50-4e1a-bde5-2a80380dccc7.png)
+![relation_coord_with_Tx_1X8_beams_NLOS](https://user-images.githubusercontent.com/65310634/216441118-289578ff-84a4-4fbf-a61a-97ae930cb259.png)
+![relation_coord_with_Tx_1X8_beams_extend_NLOS](https://user-images.githubusercontent.com/65310634/216441130-20c29afb-6d0b-4670-848d-faa338455d49.png)
 
 
 
